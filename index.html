@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interst</title>
+</head>
+<body style="background-color: blanchedalmond;">
+
+    <h1>Simple Interest Calculator</h1>
+    <script>
+        const principal = 300;
+        const rate = 0.04;
+        const time = 4;
+         var linebreak = "<br/>";
+
+        let interest = principal * rate * time;
+        const totalAmount = principal + interest;
+        document.write("principal:")
+        document.write(principal)
+          document.write(linebreak)
+          document.write("rate:")
+          document.write(rate)
+          document.write(linebreak)
+          document.write("time:")
+          document.write(time)
+          document.write(linebreak)
+         document.write("After investing for " + time + " years at " + (rate * 100) + "%, you will have a total of " + totalAmount);
+
+        
+    </script>
+    
+</body>
+</html>
